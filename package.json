@@ -28,6 +28,6 @@
     "agent-skill"
   ],
   "overrides": {
-    "tar": "^8.0.0"
+    "tar": "^8.2.3"
   }
 }
